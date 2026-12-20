@@ -1,0 +1,10 @@
+# Keep the build context minimal — nothing in the repo except scripts/
+# is needed for the build.
+.git
+.gitignore
+.github
+README.md
+tailscale.sh
+hardened/
+config/
+*.md
